@@ -1,0 +1,214 @@
+@import url('https://fonts.googleapis.com/css2?family=Cedarville+Cursive&family=Montserrat+Alternates:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Style+Script&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+* {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  background-color: whitesmoke;
+}
+
+.otherText {
+  font-family: "Playfair Display", serif;
+  color: #ffc107a9 !important;
+  margin-bottom: 40px;
+}
+
+/* upper Navbar */
+@media (max-width:1000px) {
+  .rightSideUpperNavSocialLinks {
+    display: none !important;
+  }
+
+  .uppernav {
+    width: 100vw;
+    white-space: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .outerText {
+    animation: autoScroll 15s infinite alternate;
+  }
+
+  @keyframes autoScroll {
+    0% {
+      transform: translateX(0%);
+    }
+
+    100% {
+      transform: translateX(-115%);
+    }
+  }
+}
+
+
+/* navbar css */
+.navbar-offset-top {
+  top: 32px !important;
+}
+
+.text-light2 {
+  color: white;
+}
+
+.text-light2:hover {
+  color: #FFC107 !important;
+}
+
+.mainLogo {
+  color: white !important;
+}
+
+/* mainPage header text */
+.firstText {
+  color: #ffffff;
+  font-weight: 500;
+  font-size: clamp(20px, 4vw, 42px);
+  font-family: "Ubuntu", sans-serif;
+  text-align: left;
+}
+
+.secondText {
+  color: #FFC107;
+  font-weight: 600;
+  font-size: clamp(26px, 6vw, 54px);
+  font-family: "Montserrat Alternates", sans-serif;
+  text-align: left;
+}
+
+.thirdText {
+  color: rgba(255, 255, 255, 0.7);
+  font-weight: 500;
+  font-size: clamp(18px, 4vw, 32px);
+  font-family: "Ubuntu", sans-serif;
+  text-align: left;
+}
+
+/* buttons */
+.button2 {
+  display: inline-block;
+  transition: all 0.2s ease-in;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+  color: #090909;
+  padding: 0.5em 1.2em;
+  cursor: pointer;
+  font-size: clamp(14px, 1.2vw, 18px);
+  background: #e8e8e8;
+  border: 1px solid #e8e8e8;
+  border-radius: 0;
+  /* keep border radius 0 */
+}
+
+.button2:active {
+  color: #666;
+}
+
+.button2:before,
+.button2:after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%) scaleY(1) scaleX(1.25);
+  width: 140%;
+  height: 180%;
+  border-radius: 50%;
+  display: block;
+  z-index: -1;
+  transition: all 0.5s 0.1s cubic-bezier(0.55, 0, 0.1, 1);
+}
+
+.button2:before {
+  top: 100%;
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+.button2:after {
+  top: 180%;
+  background-color: #009087;
+}
+
+.button2:hover {
+  color: #ffffff;
+  border: 1px solid #666;
+}
+
+.button2:hover:before {
+  top: -35%;
+  background-color: #009087;
+  transform: translateX(-50%) scaleY(1.3) scaleX(0.8);
+}
+
+.button2:hover:after {
+  top: -45%;
+  background-color: #FFC107;
+  transform: translateX(-50%) scaleY(1.3) scaleX(0.8);
+}
+
+/* wrapper for text */
+.hero-text-wrapper {
+  position: absolute;
+  top: 54%;
+  left: 6%;
+  transform: translateY(-50%);
+  width: 90%;
+  max-width: 600px;
+  text-align: left;
+}
+
+@media (max-width: 576px) {
+  .hero-text-wrapper {
+    left: 5%;
+    width: 90%;
+  }
+}
+
+/* Enhanced Add to Cart Button */
+.button3 {
+  display: inline-block;
+  transition: all 0.2s ease-in;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+  color: #ffffff;
+  background: #000000;
+  padding: 0.6em 1.2em;
+  font-size: clamp(14px, 1.4vw, 16px);
+  border: 1px solid #000000;
+  border-radius: 0;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+/* Responsive Select Dropdowns */
+.select-filter {
+  width: 100%;
+  padding: 0.5em;
+  font-size: 16px;
+  border-radius: 0;
+  border: 1px solid #ccc;
+  background-color: #fff;
+  appearance: none;
+}
+/* join us section */
+.underLine {
+  height: 5px;
+  width: 113px;
+  background: #FFC107;
+  position: relative;
+  top: -15px;
+  left: 20px;
+}
+
+.textSpan {
+  font-size: 62px;
+}
+
+.pera {
+  color: #ffffffdf;
+  font-size: 1rem;
+  line-height: 1.6;
+}
